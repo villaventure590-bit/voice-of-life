@@ -33,11 +33,11 @@ const questions = [
         urdu: "اگر آپ معاشرے میں ایک چیز بہتر بنا سکتے تو وہ کیا ہوتی؟"
     },
     {
-        english: "Have you ever fallen in love?",
+        english: "Have you ever fallen in love?  if yes which things hurted you?",
         urdu: "کیا آپ کو کبھی کسی سے محبت ہوئی ہے؟"
     },
     {
-        english: "Have you ever experienced hostel life?",
+        english: "Have you ever experienced hostel life? if yes which things you gained atleast four things.",
         urdu: "کیا آپ نے کبھی ہاسٹل کی زندگی گزاری ہے؟"
     }
 ];
